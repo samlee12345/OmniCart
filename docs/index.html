@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Omni Cart</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./review.css" />
+  </head>
+  <body>
+    <a class="skip" href="#groups">Skip to products</a>
+    <main>
+      <article class="C">
+        <section>
+          <div class="top">
+            <strong>Omni Cart</strong
+            ><button id="reviewStart" title="Pin a review note (N)">Notes</button>
+          </div>
+          <h1><button id="board"></button></h1>
+          <div class="tabs" id="tabs"></div>
+          <div class="bar">
+            <label class="search action" id="search"
+              ><input
+                type="search"
+                id="query" name="query" autocomplete="off" enterkeyhint="search"
+                aria-label="Find a product"
+                placeholder="Find a product" /></label
+            ><button class="action" id="filters"></button>
+          </div>
+          <div id="summary"></div>
+          <div id="groups" tabindex="-1"></div>
+        </section>
+        <footer role="group" aria-label="Shopping actions"></footer>
+      </article>
+    </main>
+    <dialog id="sheet" aria-labelledby="dialogTitle">
+      <div id="panel"></div>
+    </dialog>
+    <div class="sr" id="announce" role="status"></div>
+    <div id="toast" role="status"></div>
+    <script src="./browser.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+#reviewStart,#drawerReview{margin-left:auto;font-size:0.8125rem;font-weight:550;color:#565458;min-width:44px;width:auto;text-align:center}
+.nt-toolbar,.nt-popover,.nt-card,.nt-marker{position:fixed;z-index:4000;line-height:1.4;font:0.8125rem -apple-system,BlinkMacSystemFont,sans-serif;background:white;color:#242329;box-shadow:0 4px 22px #17152124;border:1px solid #ddd;border-radius:15px;padding:10px}
+.nt-toolbar{left:12px;bottom:12px;display:grid;gap:5px;width:248px}
+.nt-group,.nt-popover-actions,.nt-card-body,.nt-reply{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.nt-label{flex:1;min-width:58px;font-weight:600}
+.nt-group+.nt-group{border-top:1px solid #eee;padding-top:6px}
+[data-note-tool] button{font:inherit;font-weight:550;min-height:30px;background:#f3f3f5;padding:5px 8px;border-radius:8px;color:#29292c;text-align:center}
+.nt-kind-note,.nt-popover{--pin:#6340b7}.nt-kind-discussion{--pin:#086961}
+[data-note-tool] button.nt-btn:not(.nt-secondary,.nt-ghost,.nt-danger){background:var(--pin,#242329);color:white}
+[data-note-tool] button.nt-danger{color:#942d30}
+.nt-count,.nt-badge,.nt-marker{display:inline-grid;place-items:center;font-weight:600;background:var(--pin);border-radius:20px;color:white;padding:3px 6px;min-width:21px;min-height:21px}
+.nt-marker{pointer-events:none;border:1px solid white}
+.nt-menu-wrap{position:relative}.nt-menu{position:absolute;background:white;padding:5px;box-shadow:0 4px 20px #0002;bottom:100%;left:0;border-radius:8px;width:max-content;z-index:4;display:grid;gap:3px}
+.nt-menu-wrap:last-child .nt-menu{left:auto;right:0}
+.nt-hint,.nt-status{font-size:0.75rem;color:#555}.nt-status:empty{display:none}
+.nt-rail{position:fixed;top:0;right:0;width:232px;z-index:3999;pointer-events:none}
+.nt-card{position:absolute;right:8px;width:216px;display:flex;gap:6px;align-items:flex-start;pointer-events:auto;border-left:3px solid var(--pin)}
+.nt-card-col{flex:1;min-width:0}.nt-card-text{width:100%;white-space:pre-wrap;overflow-wrap:anywhere;cursor:pointer}
+.nt-card-off,.nt-card-missing{display:none}.nt-rail.expanded{top:8px;max-height:55dvh;overflow:auto;pointer-events:auto}
+.nt-rail.expanded .nt-card{position:relative;display:flex;top:auto!important;right:auto;margin:6px}
+.nt-popover{width:min(290px,94vw);z-index:4010;display:grid;gap:8px}
+.nt-popover p{margin:0}.nt-popover-title{font-weight:650}.nt-popover-hint{font-size:0.75rem;color:#555}
+.nt-popover-actions{justify-content:flex-end}.nt-popover textarea,.nt-card textarea{border:1px solid #ccc;border-radius:8px;width:100%;padding:7px;font-size:1.0rem;resize:vertical}
+.nt-reply-list{padding:0}.nt-reply{border-top:1px solid #ddd;margin-top:8px;padding-top:6px}
+.nt-select-mode main *,.nt-select-mode #panel *{cursor:crosshair!important}
+.nt-hovered{outline:2px solid #7955ca!important;outline-offset:1px;background:#efeaff!important;color:#222!important}
+body[data-nt-kind=discussion] .nt-hovered{outline-color:#086961!important}
+body:has(.nt-popover) .nt-toolbar{visibility:hidden}
+@media(max-width:1170px){
+ .nt-toolbar{width:calc(100vw - 12px);left:6px;bottom:4px;display:flex;flex-wrap:wrap;align-items:center;padding:6px;gap:4px}
+ .nt-group+.nt-group{border:0;padding:0}.nt-label{display:none}.nt-group{gap:3px}.nt-toolbar button{font-size:0.75rem;min-height:28px;padding:4px 6px}
+ .nt-rail:not(.expanded){display:none}
+ body:has(.nt-toolbar) footer{bottom:var(--review-space,95px)}
+ body:has(.nt-toolbar) section{padding-bottom:calc(95px + var(--review-space,95px))}
+ dialog:has(.nt-toolbar) #panel{padding-bottom:calc(60px + var(--review-space,95px))}
+ dialog:has(.nt-toolbar) .savebar{bottom:var(--review-space,95px)}
+}
+body.nt-select-mode .nt-rail{display:none}
+body.nt-select-mode .nt-toolbar .nt-group:not(:has(.nt-active)),body.nt-select-mode .nt-menu-wrap,body.nt-select-mode .nt-status{display:none}
